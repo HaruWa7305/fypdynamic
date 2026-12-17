@@ -1,0 +1,15 @@
+customer_id,customer_name,email,plan_name,amount,start_date,status,last_login,payment_status
+FP001,Adam Haris,adam.haris@gmail.com,VIP Coaching,120.00,2024-09-14,Active,2026-11-09,Paid
+FP002,Bella Tan,bella.tan@gmail.com,VIP Coaching,120.00,2024-12-03,Active,2026-11-09,Paid
+FP003,Danial Reza,danial.r@outlook.com,Studio Plus,55.00,2025-02-18,Active,2026-11-08,Paid
+FP004,Eunice Yap,eunice.yap@gmail.com,VIP Coaching,120.00,2025-04-07,Active,2026-11-07,Paid
+FP005,Fauzi Salleh,fauzi.salleh@yahoo.com,Studio Plus,55.00,2025-06-25,Active,2026-11-06,Paid
+FP006,Grace Cheah,grace.cheah@gmail.com,Studio Plus,55.00,2025-08-19,Active,2026-11-05,Paid
+FP007,Harith Iskandar,harith.i@gmail.com,Essential Pass,25.00,2025-10-12,Active,2026-11-04,Paid
+FP008,Ivy Ng,ivy.ng@gmail.com,Studio Plus,55.00,2026-04-28,Active,2026-10-27,Paid
+FP009,Johan Razali,johan.razali@gmail.com,Essential Pass,25.00,2026-10-15,Active,2026-11-09,Paid
+FP010,Katrina Devi,katrina.devi@gmail.com,VIP Coaching,120.00,2025-09-30,At Risk,2026-09-03,Failed
+FP011,Lionel Koh,lionel.koh@yahoo.com,Studio Plus,55.00,2026-02-09,At Risk,2026-08-22,Failed
+FP012,Maya Aziz,maya.aziz@gmail.com,Essential Pass,25.00,2025-07-11,Cancelled,2026-07-18,Failed
+FP013,Norman Ho,norman.ho@outlook.com,Studio Plus,55.00,2025-11-26,Cancelled,2026-06-29,Failed
+FP014,Sonia Kaur,sonia.kaur@gmail.com,Essential Pass,25.00,2026-01-05,Cancelled,2026-07-30,Failed

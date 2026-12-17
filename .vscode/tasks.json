@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Start Backend Server (Port 5000)",
+      "type": "shell",
+      "command": "node backend/server.js",
+      "problemMatcher": [],
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "group": "retainly"
+      }
+    },
+    {
+      "label": "2. Start Frontend Dev Server (Port 3000)",
+      "type": "shell",
+      "command": "npm run dev --prefix frontend",
+      "problemMatcher": [],
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "group": "retainly"
+      }
+    },
+    {
+      "label": "Run Full Stack RETAINLY (Backend + Frontend)",
+      "dependsOn": [
+        "1. Start Backend Server (Port 5000)",
+        "2. Start Frontend Dev Server (Port 3000)"
+      ],
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}

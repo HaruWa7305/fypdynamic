@@ -1,0 +1,16 @@
+customer_id,customer_name,email,plan_name,amount,start_date,status,last_login,payment_status
+TW001,Alya Sofea,alya@kinetix.my,Business,99.00,2024-11-12,Active,2026-11-09,Paid
+TW002,Brandon Lee,brandon@sprintio.sg,Business,99.00,2025-02-05,Active,2026-11-08,Paid
+TW003,Chong Wei Ming,weiming@pixelcraft.my,Pro Team,49.00,2025-04-18,Active,2026-11-07,Paid
+TW004,Diyana Azhar,diyana@agilehub.my,Pro Team,49.00,2025-06-21,Active,2026-11-06,Paid
+TW005,Eugene Lim,eugene@northstar.co,Business,99.00,2025-08-14,Active,2026-11-09,Paid
+TW006,Farisha Nordin,farisha@collabworks.my,Starter,19.00,2026-01-19,Active,2026-10-30,Paid
+TW007,Gavin Ong,gavin@devlane.sg,Pro Team,49.00,2026-04-02,Active,2026-10-28,Paid
+TW008,Hana Syahirah,hana@briefly.my,Starter,19.00,2026-06-11,Active,2026-10-24,Paid
+TW009,Irwan Shah,irwan@syncboard.io,Pro Team,49.00,2026-10-08,Active,2026-11-09,Paid
+TW010,Joyce Tan,joyce@taskloft.sg,Starter,19.00,2026-10-24,Active,2026-11-08,Paid
+TW011,Khairul Anuar,khairul@vectorops.my,Business,99.00,2025-09-15,At Risk,2026-09-02,Failed
+TW012,Lydia Foo,lydia@workgrid.my,Pro Team,49.00,2026-02-27,At Risk,2026-08-29,Failed
+TW013,Mikael Yusof,mikael@boardflow.co,Starter,19.00,2026-05-05,At Risk,2026-09-14,Paid
+TW014,Nadia Rahman,nadia@oldproj.my,Pro Team,49.00,2025-07-01,Cancelled,2026-07-12,Failed
+TW015,Owen Chua,owen@archive.sg,Starter,19.00,2025-12-03,Cancelled,2026-06-25,Failed

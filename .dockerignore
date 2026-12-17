@@ -1,0 +1,13 @@
+node_modules
+**/node_modules
+frontend/dist
+backend/retainly.db
+backend/retainly.db-shm
+backend/retainly.db-wal
+backend/subscription_db.db
+backend/subscription_db.db-shm
+backend/subscription_db.db-wal
+backend/uploads
+backend/.env
+.git
+.vscode

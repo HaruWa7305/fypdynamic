@@ -1,0 +1,13 @@
+customer_id,customer_name,email,plan_name,amount,start_date,status,last_login,payment_status
+EDU001,Amira Batrisyia,amira.b@studentmail.my,Mentor Pro,69.90,2025-03-10,Active,2026-11-09,Paid
+EDU002,Caleb Wong,caleb.wong@gmail.com,All-Access,29.90,2025-05-22,Active,2026-11-08,Paid
+EDU003,Deepa Subramaniam,deepa.s@outlook.com,Mentor Pro,69.90,2025-07-19,Active,2026-11-07,Paid
+EDU004,Fikri Hakim,fikri.hakim@yahoo.com,All-Access,29.90,2026-03-15,Active,2026-10-29,Paid
+EDU005,Hazel Khoo,hazel.khoo@gmail.com,Basic Learner,14.90,2026-06-08,Active,2026-10-22,Paid
+EDU006,Iman Haziq,iman.haziq@gmail.com,All-Access,29.90,2026-09-29,Active,2026-11-09,Paid
+EDU007,Janice Teo,janice.teo@gmail.com,Basic Learner,14.90,2026-10-11,Active,2026-11-08,Paid
+EDU008,Kamil Zaki,kamil.zaki@outlook.com,Mentor Pro,69.90,2026-10-26,Active,2026-11-09,Paid
+EDU009,Melissa Sim,melissa.sim@gmail.com,All-Access,29.90,2025-11-04,At Risk,2026-09-01,Failed
+EDU010,Naufal Azizi,naufal.azizi@gmail.com,Mentor Pro,69.90,2026-01-14,At Risk,2026-08-19,Failed
+EDU011,Qistina Ali,qistina.ali@yahoo.com,Basic Learner,14.90,2026-04-21,At Risk,2026-09-10,Paid
+EDU012,Ryan Lim,ryan.lim@gmail.com,All-Access,29.90,2025-10-02,Cancelled,2026-07-04,Failed
